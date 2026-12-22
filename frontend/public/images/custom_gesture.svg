@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Custom gesture placeholder">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#3a0a0d"/>
+      <stop offset="0.55" stop-color="#140506"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9e2a8"/>
+      <stop offset="0.5" stop-color="#d9a441"/>
+      <stop offset="1" stop-color="#8b5a1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.65">
+    <circle cx="400" cy="270" r="118"/>
+    <circle cx="400" cy="270" r="146" stroke-dasharray="3 14"/>
+    <path d="M250 470 C300 410 340 395 400 395 C460 395 500 410 550 470"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M342 320 C330 270 330 225 338 196"/>
+    <path d="M366 300 C362 245 364 205 370 172"/>
+    <path d="M394 300 C393 245 396 200 402 168"/>
+    <path d="M422 308 C427 255 433 220 440 195"/>
+    <path d="M448 330 C462 300 470 275 480 252"/>
+    <path d="M334 355 C358 330 375 322 400 320 C425 322 442 332 462 356"/>
+  </g>
+  <text x="400" y="525" text-anchor="middle" fill="#f4dfb2" font-family="Georgia, serif" font-size="28" letter-spacing="6">YOUR GESTURE</text>
+  <text x="400" y="558" text-anchor="middle" fill="#b98a3c" font-family="Georgia, serif" font-size="15" letter-spacing="4">TRAIN IT. NAME IT. OWN IT.</text>
+</svg>

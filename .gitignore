@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/public/mediapipe/wasm/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime data collected by the app (samples, custom gestures, leaderboard)
+backend/data/*
+!backend/data/.gitkeep
+
+# Root scratch media (app assets live in frontend/public/)
+/*.mp3
+/*.mp4
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

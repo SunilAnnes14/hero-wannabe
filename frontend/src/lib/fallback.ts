@@ -1,0 +1,128 @@
+import type { GestureConfig, UnknownConfig } from '../types';
+
+/**
+ * Display-only copy of the four bundled signatures.
+ * Used by Home and Gallery when the API is offline, so the lookbook still reads.
+ * Live recognition, training and leaderboard always use the backend config.
+ */
+export const FALLBACK_GESTURES: GestureConfig[] = [
+  {
+    gesture_id: 'rajini_baba',
+    display_name: 'Baba Mudra',
+    actor_name: 'Rajinikanth',
+    actor_title: 'Superstar',
+    movie_name: 'Baasha',
+    movie_year: 1995,
+    gesture_description:
+      'The iconic Apana mudra from Baba: index and little fingers raised, middle and ring fingers folded under the thumb.',
+    instructions: [
+      'Raise one hand to shoulder or head height with the palm facing the camera.',
+      'Stretch your index finger and little finger straight up.',
+      'Fold your middle and ring fingers, then press your thumb over them.',
+      'Hold the mudra steady. Either hand works.',
+    ],
+    dialogue_text: 'நல்லவங்கள ஆண்டவன் சோதிப்பான், ஆனா கைவிடமாட்டான். கெட்டவங்களுக்கு ஆண்டவன் நெறைய கொடுப்பான், ஆனா கை விட்ருவான்.',
+    dialogue_meaning: 'God tests the good, but He never abandons them. To the wicked He gives plenty, but He lets them go.',
+    dialogue_audio: '/audio/rajini_dialogue.mp3',
+    dialogue_audio_placeholder: false,
+    reference_image: '/images/rajini_baba.jpg',
+    model_class: 'rajini_baba',
+    confidence_threshold: 0.7,
+    cooldown_seconds: 10,
+    required_frames: 5,
+    accent: '#e7b04b',
+    detected_headline: 'SUPERSTAR RAJINIKANTH DETECTED',
+    is_custom: false,
+  },
+  {
+    gesture_id: 'ajith_dance_pose',
+    display_name: 'Dance Pose',
+    actor_name: 'Ajith Kumar',
+    actor_title: 'Thala',
+    movie_name: 'Billa 2',
+    movie_year: 2012,
+    gesture_description:
+      'A dance pose with one arm lifted above the forehead and the other arm folded across the chest.',
+    instructions: [
+      'Stand back so your head, both elbows and both hands are in frame.',
+      'Lift one arm high and hold your open hand just above your forehead.',
+      'Fold the other arm across your chest, hand near the opposite shoulder.',
+      'Hold the pose with both arms clearly visible. Mirroring works on either side.',
+    ],
+    dialogue_text: 'என் வாழ்க்கையில் ஒவ்வொரு நாளும், ஒவ்வொரு நிமிஷமும், ஏன் ஒவ்வொரு நொடியும் நானா செதுக்கினது டா!',
+    dialogue_meaning: 'Every day, every minute, why, every second of my life — I carved it myself, man!',
+    dialogue_audio: '/audio/billa_2_dialogue.mp3',
+    dialogue_audio_placeholder: false,
+    reference_image: '/images/ajith_dance_pose.jpg',
+    model_class: 'ajith_dance_pose',
+    confidence_threshold: 0.72,
+    cooldown_seconds: 10,
+    required_frames: 5,
+    accent: '#d9a441',
+    detected_headline: 'THALA AJITH KUMAR DETECTED',
+    is_custom: false,
+  },
+  {
+    gesture_id: 'kamal_eye_circle',
+    display_name: 'Eye Circle',
+    actor_name: 'Kamal Haasan',
+    actor_title: 'Ulaganayagan',
+    movie_name: 'Vettaiyaadu Vilaiyaadu',
+    movie_year: 2006,
+    gesture_description:
+      'A thumb-and-index circle held right beside one eye, with the other three fingers fanned out.',
+    instructions: [
+      'Look at the camera and keep your full face visible.',
+      'Touch your thumb tip to your index tip to make a small circle.',
+      'Keep your middle, ring and little fingers extended.',
+      'Hold the circle near one eye, slightly outside or below it. Either hand works.',
+    ],
+    dialogue_text: 'ச்சீ… சின்ன பசங்க… யாரு கூட விளையாடுறீங்க? விடுவேனா! ஐயா!',
+    dialogue_meaning: 'Tch... small kids... who are you playing with? I won\'t let you off! Sir!',
+    dialogue_audio: '/audio/vettaiyadu_vilaiyadu.mp3',
+    dialogue_audio_placeholder: false,
+    reference_image: '/images/kamal_eye_circle.jpg',
+    model_class: 'kamal_eye_circle',
+    confidence_threshold: 0.72,
+    cooldown_seconds: 10,
+    required_frames: 5,
+    accent: '#f0c56a',
+    detected_headline: 'ULAGANAYAGAN KAMAL HAASAN DETECTED',
+    is_custom: false,
+  },
+  {
+    gesture_id: 'vijay_thuppakki_neck_tilt',
+    display_name: 'Thuppakki Neck Tilt',
+    actor_name: 'Thalapathy Vijay',
+    actor_title: 'Thalapathy',
+    movie_name: 'Thuppakki',
+    movie_year: 2012,
+    gesture_description:
+      'The Thuppakki signature style: a clear sideways neck tilt toward one shoulder while the shoulders stay nearly level and the eyes stay on the camera.',
+    instructions: [
+      'Face the camera with your head upright and both shoulders in frame.',
+      'Keep your shoulders almost level and your eyes on the lens.',
+      'Tilt your head firmly to one side, about 25 to 40 degrees, bringing your ear toward your shoulder.',
+      'Add a small sideways neck lean and hold it. Small, ordinary head tilts do not count. Left and right both work.',
+    ],
+    dialogue_text: '',
+    dialogue_audio: '/audio/vijay_dialogue.mp3',
+    dialogue_audio_placeholder: false,
+    reference_image: '/images/vijay_thuppakki_neck_tilt.jpg',
+    model_class: 'vijay_thuppakki_neck_tilt',
+    confidence_threshold: 0.74,
+    cooldown_seconds: 10,
+    required_frames: 5,
+    accent: '#e8b24c',
+    detected_headline: 'THALAPATHY VIJAY DETECTED',
+    is_custom: false,
+  },
+];
+
+export const FALLBACK_UNKNOWN: UnknownConfig = {
+  gesture_id: 'unknown',
+  display_name: 'Unknown gesture',
+  model_class: 'unknown',
+  confidence_threshold: 0.5,
+  required_frames: 4,
+};
